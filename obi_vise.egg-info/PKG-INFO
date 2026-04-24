@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: obi-vise
+Version: 0.1.0
+Summary: Local memory and contextual search over Codex chats
+Requires-Python: >=3.11
